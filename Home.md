@@ -10,5 +10,5 @@ What You'll Master:
 * **Big Data Tools:** Get an introduction to big data technologies like SQL for database querying.
 * **Hands-on Projects:** Apply your knowledge to real-world datasets and build a professional portfolio.
 
-**Visit: **[[text](https://zizafirst.com/courses.html)](https://zizafirst.com/courses.html) 
+**Visit:** [[text](https://zizafirst.com/courses.html)](https://zizafirst.com/courses.html) 
 This course is your complete guide to becoming a skilled data scientist, capable of solving real-world problems.
